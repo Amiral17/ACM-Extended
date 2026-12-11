@@ -3,7 +3,7 @@
     <Package name="GUI">
         <Key ID="STR_ACM_GUI_Category">
             <English>ACME: GUI</English>
-            <French>ACM : INTERFACE</French>
+            <French>ACME : INTERFACE</French>
             <Spanish>ACM: Interfaz</Spanish>
             <Polish>ACM: Interfejs</Polish>
             <Portuguese>ACM: Interface</Portuguese>
@@ -14,7 +14,7 @@
         </Key>
         <Key ID="STR_ACM_GUI_NoExternalBleeding">
             <English>No external bleeding</English>
-            <French>Pas de saignement externe</French>
+            <French>Pas de saignement extériorisé</French>
             <Spanish>Sin Sangrado Externo</Spanish>
             <Polish>Brak krwawienia zewnętrznego</Polish>
             <Portuguese>Sem sangramento externo</Portuguese>
@@ -184,7 +184,7 @@
             </Key>
             <Key ID="STR_ACM_GUI_Triage_Priority4">
                 <English>Expectant</English>
-                <French>En attente</French>
+                <French>Décédé</French>
                 <Spanish>Expectante</Spanish>
                 <Polish>Oczekujacy</Polish>
                 <Portuguese>Expectante</Portuguese>
