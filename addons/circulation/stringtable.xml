@@ -14,7 +14,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_Category_BloodTypes">
             <English>Blood Types</English>
-            <French>Types de sang</French>
+            <French>Groupes sanguins</French>
             <Spanish>Grupos Sanguíneos</Spanish>
             <Polish>Grupy krwi</Polish>
             <Portuguese>Tipos sanguíneos</Portuguese>
@@ -25,7 +25,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_Category_CPR">
             <English>CPR</English>
-            <French>RCP</French>
+            <French>Massage cardiaque</French>
             <Spanish>RCP</Spanish>
             <Polish>RKO</Polish>
             <Portuguese>RCP</Portuguese>
@@ -80,6 +80,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_Category_Medication">
             <English>Medication</English>
+            <French>Médicaments</French>
             <Spanish>Medicación</Spanish>
             <Portuguese>Medicamentos</Portuguese>
             <Russian>Медикаменты</Russian>
@@ -88,7 +89,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_AEDDistanceLimit">
             <English>AED Distance Limit</English>
-            <French>Limite de distance des DAE</French>
+            <French>Distance d'utilisation des DAE</French>
             <Spanish>Límite de Distancia del DEA</Spanish>
             <Polish>Odległość do pracy defibrylatora</Polish>
             <Portuguese>Limite de distância do DEA</Portuguese>
@@ -110,7 +111,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Allow_AED">
             <English>Allow AED</English>
-            <French>Autoriser le DAE</French>
+            <French>Permettre l'utilisation du DAE</French>
             <Spanish>Permitir DEA</Spanish>
             <Polish>Pozwól na defibrylator</Polish>
             <Portuguese>Permitir DEA</Portuguese>
@@ -132,6 +133,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Allow_AmmoniaInhalant">
             <English>Allow Ammonia Inhalant</English>
+            <French>Permettre l'utilisation de sels d'ammonium</French>
             <Spanish>Permitir inhalador de amoníaco</Spanish>
             <Portuguese>Permitir inalador de amônia</Portuguese>
             <Russian>Разрешить нашатырь (ингалянт)</Russian>
@@ -140,6 +142,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Allow_AmmoniaInhalant_Desc">
             <English>Training level required to use ammonia inhalant</English>
+            <French>Niveau de formation requis pour l'utilisation de sels d'ammonium</French>
             <Spanish>Nivel de entrenamiento requerido para utilizar el inhalador</Spanish>
             <Portuguese>Nível de treinamento necessário para usar o inalador de amônia</Portuguese>
             <Russian>Уровень подготовки для использования аммиачного ингалянта</Russian>
@@ -148,6 +151,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Allow_FentanylLozenge">
             <English>Allow Fentanyl Lozenge</English>
+            <French>Permettre l'utilisation de fentanyl transmuqueux</French>
             <Spanish>Permitir pastilla de fentanilo</Spanish>
             <Portuguese>Permitir pirulito de fentanil</Portuguese>
             <Russian>Разрешить леденец фентанила</Russian>
@@ -156,6 +160,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Allow_FentanylLozenge_Desc">
             <English>Training level required to administer fentanyl lozenges</English>
+            <French>Niveau de formation requis pour l'utilisation de fentanyl transmuqueux</French>
             <Spanish>Nivel de entrenamiento requerido para administrar la pastilla de fentanilo</Spanish>
             <Portuguese>Nível de treinamento necessário para administrar pirulitos de fentanil</Portuguese>
             <Russian>Уровень подготовки для введения леденцов с фентанилом</Russian>
@@ -164,7 +169,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Allow_IO">
             <English>Allow IO</English>
-            <French>Autoriser les IO</French>
+            <French>Permettre l'insertion de voies IO</French>
             <Spanish>Permitir IO</Spanish>
             <Polish>Pozwól na wkłucie IO</Polish>
             <Portuguese>Permitir IO</Portuguese>
@@ -175,7 +180,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Allow_IO_Desc">
             <English>Training level required to insert IOs</English>
-            <French>Niveau de formation requis pour l'insertion des IO</French>
+            <French>Niveau de formation requis pour l'insertion de voies intraosseuses</French>
             <Spanish>Nivel de entrenamiento requerido para insertar vías IO</Spanish>
             <Polish>Poziom wyszkolenia potrzebny do wykonania wkłucia IO</Polish>
             <Portuguese>Nível de treinamento necessário para inserir IOs</Portuguese>
@@ -186,7 +191,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Allow_IV">
             <English>Allow IV</English>
-            <French>Autoriser l'IV</French>
+            <French>Permettre la pose de voies IV</French>
             <Spanish>Permitir IV</Spanish>
             <Polish>Pozwól na wkłucie IV</Polish>
             <Portuguese>Permitir IV</Portuguese>
@@ -197,7 +202,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Allow_IV_Desc">
             <English>Training level required to insert IVs</English>
-            <French>Niveau de formation requis pour la pose d'intraveineuses</French>
+            <French>Niveau de formation requis pour la pose de voies intraveineuses</French>
             <Spanish>Nivel de entrenamiento requerido para insertar vías IV</Spanish>
             <Polish>Poziom wyszkolenia potrzebny do wykonania wkłucia IV</Polish>
             <Portuguese>Nível de treinamento necessário para inserir IVs</Portuguese>
@@ -208,6 +213,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Allow_Syringe">
             <English>Allow Syringe</English>
+            <French>Permettre l'utilisation de seringues</French>
             <Spanish>Permitir jeringa</Spanish>
             <Portuguese>Permitir seringa</Portuguese>
             <Russian>Разрешить шприц</Russian>
@@ -216,6 +222,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Allow_Syringe_Desc">
             <English>Training level required to use syringes</English>
+            <French>Niveau de formation requis pour l'utilisation de seringues</French>
             <Spanish>Nivel de entrenamiento requerido para utilizar jeringas</Spanish>
             <Portuguese>Nível de treinamento necessário para usar seringas</Portuguese>
             <Russian>Уровень подготовки для использования шприцов</Russian>
@@ -235,7 +242,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_BloodType_Ratio_%1_Desc">
             <English>Ratio out of 100 that is taken by the %1 blood type, ratios must add up to exactly 100</English>
-            <French>Coefficient avec 100 pour le groupe sanguin %1, la somme des coefficients doit être égale à 100.</French>
+            <French>Proportion sur 100 que correspond le groupe sanguin %1, la somme des proportions doit être égale à 100.</French>
             <Spanish>Proporción sobre 100 correspondiente al grupo sanguíneo %1, las proporciones deben sumar exactamente 100</Spanish>
             <Polish>Współczynnik ze 100 przydzielony grupy krwi %1, współczynniki muszą dodawać się dokładnie do 100</Polish>
             <Portuguese>Proporção de 100 que é obtida pelo tipo sanguíneo %1; as proporções devem somar exatamente 100</Portuguese>
@@ -246,7 +253,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_CPREffectiveness">
             <English>CPR Effectiveness Multiplier</English>
-            <French>Multiplicateur d'efficacité de la RCP</French>
+            <French>Multiplicateur d'efficacité du massage cardiaque</French>
             <Spanish>Multiplicador de efectividad de RCP</Spanish>
             <Polish>Mnożnik skuteczności RKO</Polish>
             <Portuguese>Multiplicador de eficiência da RCP</Portuguese>
@@ -257,7 +264,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_CPREffectiveness_Desc">
             <English>Sets overall CPR effectiveness</English>
-            <French>Définit l'efficacité globale de la RCP</French>
+            <French>Définit l'efficacité globale du massage cardiaque</French>
             <Spanish>Configura la efectividad general del RCP</Spanish>
             <Polish>Szansa na spontaniczny powrót krążenia podczas wykonywania resuscytacji krążeniowo-oddechowej</Polish>
             <Portuguese>Define a eficácia geral da RCP</Portuguese>
@@ -290,7 +297,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_CardiacArrestChance">
             <English>Critical Damage Cardiac Arrest Chance</English>
-            <French>Risque d'arrêt cardiaque soudain</French>
+            <French>Risque d'arrêt cardiaque par dégâts critiques</French>
             <Spanish>Probabilidad de paro cardíaco por daño crítico</Spanish>
             <Polish>Szansa na nagłe zatrzymanie krążenia</Polish>
             <Portuguese>Dano crítico chance de parada cardíaca</Portuguese>
@@ -301,7 +308,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_CardiacArrestChance_Desc">
             <English>Sets chance for unit to go into cardiac arrest after taking critical damage</English>
-            <French>Définit la probabilité que l'unité fasse un arrêt cardiaque après avoir subi des dégâts critiques</French>
+            <French>Définit la probabilité que l'unité fasse un arrêt cardiaque après avoir subi des dégâts importants</French>
             <Spanish>Define la probabilidad de que una unidad entre en paro tras recibir daño crítico</Spanish>
             <Polish>Szansa na NZK przy otrzymaniu krytycznych obrażeń</Polish>
             <Portuguese>Define a chance de a unidade entrar em parada cardíaca após sofrer dano crítico</Portuguese>
@@ -323,7 +330,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_CardiacArrestDeteriorationRate_Desc">
             <English>Chance that rhythm will deteriorate while in cardiac arrest</English>
-            <French>Risque d'aggravation du rythme cardiaque</French>
+            <French>Risque d'aggravation du rythme cardiaque lors d'arrêt cardiaque</French>
             <Spanish>Probabilidad de deterioro del ritmo durante un paro cardíaco</Spanish>
             <Polish>Szansa na pogorszenie się rytmu serca</Polish>
             <Portuguese>Chance de deterioração do ritmo durante a parada cardíaca</Portuguese>
@@ -356,7 +363,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_CoagulationClottingAffectAI_Desc">
             <English>Sets whether clotting is allowed for AI</English>
-            <French>Définit si la coagulation est autorisée pour l'IA</French>
+            <French>Définit si la coagulation est autorisée pour les unités IA</French>
             <Spanish>Define si la IA puede coagular</Spanish>
             <Polish>Ustawia czy u jednostki SI mają tworzyć się skrzepy</Polish>
             <Portuguese>Define se a coagulamento é permitida para IA</Portuguese>
@@ -409,7 +416,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_Hardcore_PostCardiacArrest_Desc">
             <English>[HARDCORE] Sets whether there should be a decrease in cardiac output after ROSC requiring further treatment to fully treat</English>
-            <French>[HARDCORE] Définit si le débit cardiaque doit être réduit après le retour spontané de la circulation (ROSC).</French>
+            <French>[HARDCORE] Définit si le débit cardiaque doit être réduit après le retour spontané de la circulation (ROSC), nécessitant des soins supplémentaires.</French>
             <Spanish>[EXTREMO] Define si debe haber una disminución del gasto cardíaco tras ROSC que requiera tratamiento adicional para resolverse por completo</Spanish>
             <Polish>[HARDCORE] Ustawia czy po spontanicznym powrocie krążenia (ROSC) powinna pojawić się obniżona wydajność serca</Polish>
             <Portuguese>[HARDCORE] Define se deve haver uma diminuição na eficiência cardíaco após o ROSC, exigindo tratamento adicional para o tratamento completo</Portuguese>
@@ -420,7 +427,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_IVComplications">
             <English>Enable IV Complications</English>
-            <French>Permettre les complications IV</French>
+            <French>Permettre les complications des voies IV</French>
             <Spanish>Activar complicaciones IV</Spanish>
             <Polish>Włącz komplikacje IV</Polish>
             <Portuguese>Habilitar complicações com IV</Portuguese>
@@ -431,7 +438,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_IVComplicationsDeteriorate">
             <English>Enable IV Complication Deterioration</English>
-            <French>Activer  l'aggravation des complications IV</French>
+            <French>Activer l'aggravation des complications des voies IV</French>
             <Spanish>Activar deterioro de complicaciones en vías IV</Spanish>
             <Polish>Włącz pogarszanie się komplikacji IV</Polish>
             <Portuguese>Deterioração de complicações de habilitação IV</Portuguese>
@@ -442,7 +449,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_IVComplicationsDeteriorate_Desc">
             <English>Sets whether IVs with complications can deteriorate during use, or deteriorate into a complication if one isn't already present</English>
-            <French>Définit si des problèmes d'insertion IV peuvent survenir pendant l'utilisation</French>
+            <French>Définit si des voies IV compliquées peuvent se détériorer pendant l'utilisation, ou causer des complications s'il n'y en a pas</French>
             <Spanish>Define si las complicaciones de las vías IV pueden empeorar durante su uso o si pueden aparecer complicaciones en vías que aún no las presentan</Spanish>
             <Polish>Ustawia czy mogą pojawić się problemy z wkłuciem IV podczas użycia</Polish>
             <Portuguese>Define se os IVs com complicações podem se deteriorar durante o uso ou se deteriorar em uma complicação, caso ela ainda não esteja presente</Portuguese>
@@ -453,7 +460,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_IVComplications_Desc">
             <English>Sets whether IVs can get complications if inserted on damaged limbs</English>
-            <French>Indique si l'insertion d'une perfusion peut poser des problèmes si elle a été effectuée sur un membre endommagé.</French>
+            <French>Indique si l'insertion d'une voies IV peut se compliquer si elle a été effectuée sur un membre endommagé.</French>
             <Spanish>Define si una vía IV insertada en extremidades dañadas puede tener complicaciones</Spanish>
             <Polish>Ustawia czy mogą pojawić się problemy z wkłuciem IV jeśli zostało wykonane na uszkodzonej kończynie</Polish>
             <Portuguese>Define se os IVs podem causar complicações se inseridos em membros lesionados</Portuguese>
@@ -464,6 +471,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_ReusableSyringe">
             <English>Reusable Syringes</English>
+            <French>Seringues réutilisables</French>
             <Spanish>Jeringas reutilizables</Spanish>
             <Russian>Многоразовые шприцы</Russian>
             <Korean>주사기 재사용</Korean>
@@ -471,6 +479,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_ReusableSyringe_Desc">
             <English>Sets whether syringes are reusable instead of consumed on medication administration</English>
+            <French>Définit si les seringues sont réutilisables au lieu d'être à usage unique lors d'administration de médicaments</French>
             <Spanish>Define si las jeringas son un objeto reutilizable en vez de ser consumidas al aplicar la dosis de medicina</Spanish>
             <Russian>Задаёт, являются ли шприцы многоразовыми вместо расходуемых</Russian>
             <Korean>약물 투여 시 주사기를 소비하지 않고 재사용할지 설정합니다.</Korean>
@@ -489,7 +498,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_SelfIO_Desc">
             <English>Allow self-application of IO</English>
-            <French>Permettre l'auto-application de l'IO</French>
+            <French>Permettre l'auto-application de voies IO</French>
             <Spanish>Permitir autoinserción de acceso intraóseo</Spanish>
             <Polish>Pozwól na wykonanie wkłucia IO na sobie</Polish>
             <Portuguese>Permitir a autoaplicação de IO</Portuguese>
@@ -511,7 +520,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_SelfIV_Desc">
             <English>Allow self-application of IV</English>
-            <French>Autoriser la pose d'une IV sur soi-même</French>
+            <French>Permettre l'auto-application d'une voie IV</French>
             <Spanish>Permitir autoinserción de acceso intravenoso</Spanish>
             <Polish>Pozwól na wykonanie wkłucia IV na sobie</Polish>
             <Portuguese>Permitir a autoaplicação de IV</Portuguese>
@@ -533,7 +542,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_TreatmentTime_IO_EZ_Desc">
             <English>Time to insert EZ-IO</English>
-            <French>Temps pour insérer EZ-IO</French>
+            <French>Temps pour insérer une voie EZ-IO</French>
             <Spanish>Tiempo para utilizar el sistema EZ-IO</Spanish>
             <Polish>Czas potrzebny do wykonania wkłucia EZ-IO</Polish>
             <Portuguese>Tempo para inserir EZ-IO</Portuguese>
@@ -555,7 +564,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_TreatmentTime_IO_FAST1_Desc">
             <English>Time to insert FAST1 IO</English>
-            <French>Temps pour insérer FAST1 IO</French>
+            <French>Temps pour insérer une voie FAST1 IO</French>
             <Spanish>Tiempo para insertar FAST1 IO</Spanish>
             <Polish>Czas potrzebny do wykonania wkłucia urządzeniem FAST1 IO</Polish>
             <Portuguese>Tempo para inserir FAST1 IO</Portuguese>
@@ -577,7 +586,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_TreatmentTime_IV_14_Desc">
             <English>Time to insert 14g IV</English>
-            <French>Temps pour insérer 14g IV</French>
+            <French>Temps pour poser une voie IV de calibre 14g</French>
             <Spanish>Tiempo para insertar vía venosa 14G</Spanish>
             <Polish>Czas potrzebny do wykonania wkłucia IV igłą 14g</Polish>
             <Portuguese>Tempo para inserir IV 14g</Portuguese>
@@ -599,7 +608,7 @@
         </Key>
         <Key ID="STR_ACM_Circulation_SETTING_TreatmentTime_IV_16_Desc">
             <English>Time to insert 16g IV</English>
-            <French>Temps pour insérer 16g IV</French>
+            <French>Temps pour poser une voie IV de calibre 14g</French>
             <Spanish>Tiempo para insertar vía venosa 16G</Spanish>
             <Polish>Czas potrzebny do wykonania wkłucia IV igłą 16g</Polish>
             <Portuguese>Tempo para inserir IV 16g</Portuguese>
@@ -633,7 +642,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_AnalyzeRhythm">
                 <English>Analyze Rhythm (LP15)</English>
-                <French>Analyse du rythme (LP15)</French>
+                <French>Analyse du rythme cardiaque (LP15)</French>
                 <Spanish>Analizar Ritmo (LP15)</Spanish>
                 <Polish>Analizuj rytm (LP15)</Polish>
                 <Portuguese>Analisar o ritmo (LP15)</Portuguese>
@@ -644,7 +653,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_ApplyPads">
                 <English>Apply LP15 Pads</English>
-                <French>Appliquer les électrodes de DAE (LP15)</French>
+                <French>Appliquer les électrodes du DAE (LP15)</French>
                 <Spanish>Poner Electrodos del DEA (LP15)</Spanish>
                 <Polish>Załóż elektrody (LP15)</Polish>
                 <Portuguese>Aplicar eletrodos do DEA (LP15)</Portuguese>
@@ -666,7 +675,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_CancelCharge">
                 <English>Cancel Charge (LP15)</English>
-                <French>Décharger le défibrillateur (LP15)</French>
+                <French>Annuler la charge du défibrillateur (LP15)</French>
                 <Spanish>Cancelar Carga (LP15)</Spanish>
                 <Polish>Odwołaj defibrylacje (LP15)</Polish>
                 <Portuguese>Cancelar carga (LP15)</Portuguese>
@@ -688,7 +697,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_ConnectCapnograph">
                 <English>Connect LP15 Capnograph</English>
-                <French>Connecter le capnographe DAE (LP15)</French>
+                <French>Connecter le capnographe du DAE (LP15)</French>
                 <Spanish>Conectar Capnógrafo del DEA (LP15)</Spanish>
                 <Polish>Załóż kapnograf defibrylatora (LP15)</Polish>
                 <Portuguese>Conectar capnógrafo do DEA (LP15)</Portuguese>
@@ -699,7 +708,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_ConnectCapnograph_Progress">
                 <English>Connecting LP15 Capnograph...</English>
-                <French>Connexion du capnographe DAE (LP15)...</French>
+                <French>Connexion du capnographe du DAE (LP15)...</French>
                 <Spanish>Conectando capnógrafo DEA (LP15)...</Spanish>
                 <Polish>Zakładanie kapnografu defibrylatora (LP15)...</Polish>
                 <Portuguese>Conectando capnógrafo do DEA (LP15)</Portuguese>
@@ -710,7 +719,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_ConnectPressureCuff">
                 <English>Connect LP15 Pressure Cuff</English>
-                <French>Connecter le brassard du tensiomètre du DAE (LP15)</French>
+                <French>Connecter le brassard à tension du DAE (LP15)</French>
                 <Spanish>Conectar Manguito del DEA (LP15)</Spanish>
                 <Polish>Załóż ciśnieniomierz defibrylatora (LP15)</Polish>
                 <Portuguese>Conectar esfigmomanômetro do DEA (LP15)</Portuguese>
@@ -721,7 +730,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_ConnectPressureCuff_Progress">
                 <English>Connecting LP15 Pressure Cuff...</English>
-                <French>Connexion du brassard du tensiomètre du DAE  (LP15)...</French>
+                <French>Connexion du brassard à tension du DAE (LP15)...</French>
                 <Spanish>Conectando manguito DEA (LP15)...</Spanish>
                 <Polish>Zakładanie ciśnieniomierza defibrylarota (LP15)...</Polish>
                 <Portuguese>Conectando esfigmomanômetro do DEA (LP15)...</Portuguese>
@@ -732,7 +741,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_ConnectPulseOximeter">
                 <English>Connect LP15 Pulse Oximeter</English>
-                <French>Fixer l'oxymètre de pouls du DAE (LP15)</French>
+                <French>Connecter l'oxymètre de pouls du DAE (LP15)</French>
                 <Spanish>Conectar Pulsioxímetro del DEA (LP15)</Spanish>
                 <Polish>Załóż pulsoksymetr defibrylatora (LP15)</Polish>
                 <Portuguese>Conectar oxímetro do DEA (LP15)</Portuguese>
@@ -776,7 +785,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_DisconnectPressureCuff">
                 <English>Disconnect LP15 Pressure Cuff</English>
-                <French>Retirer le brassard du tensiomètre du DAE (LP15)</French>
+                <French>Retirer le brassard à tension du DAE (LP15)</French>
                 <Spanish>Desconectar Manguito del DEA (LP15)</Spanish>
                 <Polish>Zdejmij ciśnieniomierz defibrylatora (LP15)</Polish>
                 <Portuguese>Desconectar esfigmomanômetro do DEA (LP15)</Portuguese>
@@ -787,7 +796,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_DisconnectPressureCuff_Progress">
                 <English>Disconnecting LP15 Pressure Cuff...</English>
-                <French>Déconnecter le brassard du tensiomètre du DAE (LP15)</French>
+                <French>Déconnecter le brassard à tension du DAE (LP15)</French>
                 <Spanish>Desconectando manguito DEA (LP15)...</Spanish>
                 <Polish>Zdejmowanie ciśnieniomierza defibrylatora (LP15)...</Polish>
                 <Portuguese>Desconectando esfigmomanômetro do DEA (LP15)</Portuguese>
@@ -820,7 +829,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_ManualCharge">
                 <English>Charge LP15</English>
-                <French>Défibrillateur chargé (LP15)</French>
+                <French>Charger le défibrillateur (LP15)</French>
                 <Spanish>Cargar DEA (LP15)</Spanish>
                 <Polish>Naładuj defibrylator (LP15)</Polish>
                 <Portuguese>Carregar o DEA (LP15)</Portuguese>
@@ -831,7 +840,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_MeasureBP">
                 <English>Measure Blood Pressure (LP15)</English>
-                <French>Prendre la tension (DAE) (LP15)</French>
+                <French>Mesurer la pression artérielle (DAE) (LP15)</French>
                 <Spanish>Medir Tensión (DEA) (LP15)</Spanish>
                 <Polish>Zmierz ciśnienie krwi (defibrylator) (LP15)</Polish>
                 <Portuguese>Mensurar pressão sanguínea (DEA) (LP15)</Portuguese>
@@ -842,7 +851,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_Pads">
                 <English>AED pads</English>
-                <French>Electrodes de défibrillation (DAE)</French>
+                <French>Electrodes du défibrillateur (DAE)</French>
                 <Spanish>Electrodos del DEA</Spanish>
                 <Polish>Elektrody defibrylatora</Polish>
                 <Portuguese>Eletródos do DEA</Portuguese>
@@ -864,7 +873,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_PressureCuff">
                 <English>AED Pressure Cuff</English>
-                <French>Brassard de tensiomètre pour DAE</French>
+                <French>Brassard à tension du DAE</French>
                 <Spanish>Manguito del DEA</Spanish>
                 <Polish>Ciśnieniomierz defibrylatora</Polish>
                 <Portuguese>Esfigmomanômetro do DEA</Portuguese>
@@ -897,7 +906,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_RemovePads_Progress">
                 <English>Removing LP15 Pads...</English>
-                <French>Retrait des coussinets de DAE (LP15)...</French>
+                <French>Retrait des électrodes du DAE (LP15)...</French>
                 <Spanish>Retirando electrodos DEA (LP15)...</Spanish>
                 <Polish>Zdejmowanie elektrod (LP15)...</Polish>
                 <Portuguese>Removendo eletrodos do DEA (LP15)</Portuguese>
@@ -919,7 +928,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_ViewMonitor">
                 <English>View LP15 Monitor</English>
-                <French>Voir le moniteur DAE (LP15)</French>
+                <French>Afficher le scope (LP15)</French>
                 <Spanish>Ver Monitor DEA (LP15)</Spanish>
                 <Polish>Pokaż monitor defibrylatora (LP15)</Polish>
                 <Portuguese>Exibir o monitor do DEA (LP15)</Portuguese>
@@ -930,7 +939,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_ViewMonitor">
                 <English>View Monitor</English>
-                <French>Afficher le moniteur</French>
+                <French>Afficher le scope</French>
                 <Spanish>Ver Monitor</Spanish>
                 <Polish>Pokaż monitor</Polish>
                 <Portuguese>Exibir monitor</Portuguese>
@@ -943,7 +952,7 @@
         <Container name="// AED Monitor //">
             <Key ID="STR_ACM_Circulation_AED_Monitor_BP">
                 <English>BP</English>
-                <French>BP</French>
+                <French>PA</French>
                 <Spanish>PA</Spanish>
                 <Polish>BP</Polish>
                 <Portuguese>PA</Portuguese>
@@ -954,7 +963,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_Monitor_Button_Alarms">
                 <English>Toggle Alarms</English>
-                <French>Commuter l'alarme</French>
+                <French>Commuter les alarmes</French>
                 <Spanish>Alternar Alarmas</Spanish>
                 <Polish>Włącz alarm</Polish>
                 <Portuguese>Alternar alarmes</Portuguese>
@@ -965,7 +974,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_Monitor_Button_Analyze">
                 <English>Analyze Rhythm</English>
-                <French>Analyser le rythme</French>
+                <French>Analyser le rythme cardiaque</French>
                 <Spanish>Analizar Ritmo</Spanish>
                 <Polish>Analizuj rytm</Polish>
                 <Portuguese>Analisar ritmo</Portuguese>
@@ -976,7 +985,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_Monitor_Button_CPR">
                 <English>CPR Mode Toggle</English>
-                <French>Changer de mode RCP</French>
+                <French>Commutation du mode RCP</French>
                 <Spanish>Alternar Modo de RCP</Spanish>
                 <Polish>Aktywuj tryb RKO</Polish>
                 <Portuguese>Alternar modo RCP</Portuguese>
@@ -1042,7 +1051,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_Monitor_HR">
                 <English>HR</English>
-                <French>RC</French>
+                <French>FC</French>
                 <Spanish>FC</Spanish>
                 <Polish>HR</Polish>
                 <Portuguese>FC</Portuguese>
@@ -1053,7 +1062,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_Monitor_NIBP">
                 <English>NIBP</English>
-                <French>NIBP</French>
+                <French>PNI</French>
                 <Spanish>PANI</Spanish>
                 <Polish>NIBP</Polish>
                 <Portuguese>PANI (Pressão Arterial Não Invasiva)</Portuguese>
@@ -1064,7 +1073,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_AED_Monitor_PR">
                 <English>PR</English>
-                <French>PR</French>
+                <French>RP</French>
                 <Spanish>PR</Spanish>
                 <Polish>PR</Polish>
                 <Portuguese>FP</Portuguese>
@@ -1099,7 +1108,7 @@
         <Container name="// Actions //">
             <Key ID="STR_ACM_Circulation_Inject">
                 <English>Inject</English>
-                <French>Injecter (IM)</French>
+                <French>Injecter</French>
                 <Spanish>Inyectar</Spanish>
                 <Polish>Podaj (IM)</Polish>
                 <Portuguese>Injetar (IM)</Portuguese>
@@ -1143,7 +1152,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_Push">
                 <English>Push</English>
-                <French>Injecter (IV/IO)</French>
+                <French>Injecter un bolus</French>
                 <Spanish>Administrar</Spanish>
                 <Polish>Podaj (IV/IO)</Polish>
                 <Portuguese>Injetar (IV)</Portuguese>
@@ -1154,7 +1163,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_UseAmmoniaInhalant">
                 <English>Use Ammonia Inhalant</English>
-                <French>Utilisation des inhalations d'ammoniac</French>
+                <French>Utiliser des sels d'ammonium</French>
                 <Spanish>Usar inhalador de amoníaco</Spanish>
                 <Polish>Użyj amoniaku wziewnego</Polish>
                 <Portuguese>Uso de inalante de amônia</Portuguese>
@@ -1165,7 +1174,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_UseAmmoniaInhalant_Progress">
                 <English>Using Ammonia Inhalant...</English>
-                <French>Utilisation d'un inhalant à base d'ammoniac...</French>
+                <French>Utilisation de sels d'ammonium...</French>
                 <Spanish>Usando el inhalador de amoníaco...</Spanish>
                 <Polish>Używanie amoniaku wziewnego...</Polish>
                 <Portuguese>Usando inalador de amônia</Portuguese>
@@ -1187,7 +1196,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_UseNaloxoneSpray_Progress">
                 <English>Using Naloxone Spray...</English>
-                <French>Utilisation de la Naloxone en spray...</French>
+                <French>Utilisation du Naloxone en spray...</French>
                 <Spanish>Usando el spray de naloxona...</Spanish>
                 <Polish>Używanie naloksonu w spreju...</Polish>
                 <Portuguese>Usando o spray de naloxona...</Portuguese>
@@ -1220,7 +1229,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_UsePenthroxInhaler">
                 <English>Use Penthrox Inhaler</English>
-                <French>Utiliser l'inhalateur Penthrox</French>
+                <French>Utiliser l'inhalateur de Penthrox</French>
                 <Spanish>Usar Inhalador Penthrox</Spanish>
                 <Polish>Użyj inhalatora pentrox</Polish>
                 <Portuguese>Usar do Inalador Penthrox</Portuguese>
@@ -1255,7 +1264,7 @@
         <Container name="// CPR Action //">
             <Key ID="STR_ACM_Circulation_BeginCPR">
                 <English>Begin CPR</English>
-                <French>Commencez la RCP</French>
+                <French>Commencer la RCP</French>
                 <Spanish>Iniciar RCP</Spanish>
                 <Polish>Rozpocznij RKO</Polish>
                 <Portuguese>Começou RCP</Portuguese>
@@ -1288,7 +1297,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_CPR_Already">
                 <English>Patient already has CPR provider</English>
-                <French>Le patient reçoit déjà une RCP</French>
+                <French>Le patient se fait déjà masser par quelqu'un</French>
                 <Spanish>El paciente ya está recibiendo una RCP</Spanish>
                 <Polish>RKO jest już prowadzone na poszkodowanym</Polish>
                 <Portuguese>Paciente já tem um provedor de RCP</Portuguese>
@@ -1299,7 +1308,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_CPR_Continue">
                 <English>Continue CPR</English>
-                <French>Poursuivre la RCP</French>
+                <French>Continuer le massage</French>
                 <Spanish>Continuar RCP</Spanish>
                 <Polish>Kontynuuj RKO</Polish>
                 <Portuguese>Continuar RCP</Portuguese>
@@ -1321,7 +1330,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_CPR_Pause">
                 <English>Pause CPR</English>
-                <French>Interruption RPC</French>
+                <French>Pauser le massage</French>
                 <Spanish>Pausar RCP</Spanish>
                 <Polish>Przerwij RKO</Polish>
                 <Portuguese>Pausar RCP</Portuguese>
@@ -1332,7 +1341,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_CPR_Paused">
                 <English>Paused CPR</English>
-                <French>RPC interrompue</French>
+                <French>RCP en pause</French>
                 <Spanish>RCP pausada</Spanish>
                 <Polish>Przerwał RKO</Polish>
                 <Portuguese>Pausada RCP</Portuguese>
@@ -1343,7 +1352,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_CPR_Started">
                 <English>Started CPR</English>
-                <French>Début de la RCP</French>
+                <French>Début du massage</French>
                 <Spanish>RCP iniciada</Spanish>
                 <Polish>Rozpoczęto RKO</Polish>
                 <Portuguese>Iniciada RCP</Portuguese>
@@ -1365,7 +1374,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_CPR_Stopped">
                 <English>Stopped CPR</English>
-                <French>Arrêt de la RCP</French>
+                <French>Arrêt du massage</French>
                 <Spanish>RCP detenida</Spanish>
                 <Polish>Zakończono RKO</Polish>
                 <Portuguese>Parou RCP</Portuguese>
@@ -1376,7 +1385,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_CPR_SwapToBVM">
                 <English>Swap To BVM</English>
-                <French>Remplacer par BVM</French>
+                <French>Relai sur le BAVU</French>
                 <Spanish>Cambiar a Ventilación con Ambú</Spanish>
                 <Portuguese>Trocar para o BVM</Portuguese>
                 <Russian>Перейти на мешок Амбу</Russian>
@@ -1385,7 +1394,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_CPR_SwappedToBVM">
                 <English>Swapped To BVM</English>
-                <French>Remplacé par BVM</French>
+                <French>Relayé sur le BAVU</French>
                 <Spanish>Cambio completado</Spanish>
                 <Portuguese>Trocado para o BVM</Portuguese>
                 <Russian>Переключено на мешок Амбу</Russian>
@@ -1396,7 +1405,7 @@
         <Container name="// Capillary Refill Action //">
             <Key ID="STR_ACM_Circulation_CapillaryRefill_ActionLog">
                 <English>%1 measured capillary refill time: %2s (%3)</English>
-                <French>%1 a mesuré le temps de recapillation : %2s (%3)</French>
+                <French>%1 a mesuré le temps de recoloration capillaire : %2s (%3)</French>
                 <Spanish>%1 midió tiempo de relleno capilar: %2 s (%3)</Spanish>
                 <Polish>%1 sprawdził nawrót kapilarny: %2s (%3)</Polish>
                 <Portuguese>%1 tempo de enchimento capilar medido: %2s (%3)</Portuguese>
@@ -1407,7 +1416,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_CapillaryRefill_Hint">
                 <English>Measured Capillary Refill Time&lt;br/&gt;%1 seconds</English>
-                <French>Temps de remplissage capillaire mesuré&lt;br/&gt;%1 secondes</French>
+                <French>Temps de recoloration capillaire mesuré à&lt;br/&gt;%1 secondes</French>
                 <Spanish>Tiempo de relleno capilar medido&lt;br/&gt;%1 segundos</Spanish>
                 <Polish>Zmierzono nawrót kapilarny: &lt;br/&gt;%1 sekundy</Polish>
                 <Portuguese>Mensurou o tempo de recarga capilar&lt;br/&gt;%1 segundos</Portuguese>
@@ -1418,7 +1427,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_CheckCapillaryRefill">
                 <English>Check Capillary Refill Time</English>
-                <French>Vérifier le temps de recapillarisation</French>
+                <French>Vérifier le temps de recoloration capillaire</French>
                 <Spanish>Comprobar Tiempo de Relleno Capilar</Spanish>
                 <Polish>Sprawdź nawrót kapilarny</Polish>
                 <Portuguese>Verificar tempo de recarga de capilar</Portuguese>
@@ -1429,7 +1438,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_CheckCapillaryRefill_Progress">
                 <English>Checking Capillary Refill Time...</English>
-                <French>Vérification du temps de remplissage du capillaire...</French>
+                <French>Mesure du temps de recoloration capillaire...</French>
                 <Spanish>Comprobando tiempo de relleno capilar...</Spanish>
                 <Polish>Sprawdzanie nawrotu kapilarnego...</Polish>
                 <Portuguese>Verificando tempo de recarga capilar</Portuguese>
@@ -1442,6 +1451,7 @@
         <Container name="// Common //">
             <Key ID="STR_ACM_Circulation_Blood">
                 <English>Blood</English>
+                <French>Sang</French>
                 <Spanish>Sangre</Spanish>
                 <Portuguese>Sangue</Portuguese>
                 <Russian>Кровь</Russian>
@@ -1461,7 +1471,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_Common_InventoryTarget">
                 <English>Target: %1</English>
-                <French>Équipement vu : %1</French>
+                <French>Cible : %1</French>
                 <Spanish>Objetivo: %1</Spanish>
                 <Polish>Widziany ekwipunek: %1</Polish>
                 <Portuguese>Alvo: %1</Portuguese>
@@ -1483,7 +1493,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_Common_Self">
                 <English>Self</English>
-                <French>Personnel</French>
+                <French>Auto</French>
                 <Spanish>Propio</Spanish>
                 <Polish>Osobisty</Polish>
                 <Portuguese>Próprio</Portuguese>
@@ -1516,6 +1526,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FreshBlood">
                 <English>Fresh Blood</English>
+                <French>Sang frais</English>
                 <Spanish>Sangre fresca</Spanish>
                 <Portuguese>Sangue fresco</Portuguese>
                 <Russian>Свежая кровь</Russian>
@@ -1537,6 +1548,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FeelPulse_ActionLog">
                 <English>%1 felt for a %2 pulse</English>
+                <French>%1 a mesuré un pouls à %2</English>
                 <Spanish>%1 tomó el %2 pulso</Spanish>
                 <Russian>%1 оценил пульс на %2 артерии</Russian>
                 <Korean>%1이 %2 맥박을 촉지함</Korean>
@@ -1555,7 +1567,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FeelPulse_FeelingForPulse">
                 <English>Feeling for pulse...</English>
-                <French>Prise du pouls...</French>
+                <French>Mesure du pouls...</French>
                 <Spanish>Buscando pulso...</Spanish>
                 <Polish>Wyczuwanie tętna...</Polish>
                 <Portuguese>Sentindo o pulso...</Portuguese>
@@ -1566,7 +1578,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FeelPulse_Femoral">
                 <English>Femoral</English>
-                <French>Fémorale</French>
+                <French>Fémoral</French>
                 <Spanish>Femoral</Spanish>
                 <Polish>Udo</Polish>
                 <Portuguese>Femoral</Portuguese>
@@ -1577,7 +1589,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FeelPulse_Radial">
                 <English>Radial</English>
-                <French>Radiales</French>
+                <French>Radial</French>
                 <Spanish>Radial</Spanish>
                 <Polish>Promień</Polish>
                 <Portuguese>Radial</Portuguese>
@@ -1588,7 +1600,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FeelPulse_Stopped">
                 <English>Stopped feeling pulse</English>
-                <French>Arrêt de la prise du pouls</French>
+                <French>Arrêt de la mesure du pouls</French>
                 <Spanish>Has dejado de tomar el pulso</Spanish>
                 <Polish>Przestano wyczuwać tętno</Polish>
                 <Portuguese>Parou de sentir o pulso</Portuguese>
@@ -1601,7 +1613,7 @@
         <Container name="// Fentanyl Lozenge Actions //">
             <Key ID="STR_ACM_Circulation_FentanylLozenge">
                 <English>Lozenge (OTFC)</English>
-                <French>Pastille (OTFC)</French>
+                <French>Pastille buccale (OTFC)</French>
                 <Spanish>Piruleta de Fentanilo</Spanish>
                 <Portuguese>Pirulito (CFTO)</Portuguese>
                 <Russian>Леденец (ОТЦФ)</Russian>
@@ -1610,7 +1622,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FentanylLozenge_Already">
                 <English>Patient already has fentanyl lozenge</English>
-                <French>Le patient a déjà des pastilles de fentanyl</French>
+                <French>Le patient a déjà des pastilles buccaux de fentanyl</French>
                 <Spanish>El paciente ya tiene una piruleta de fentanilo</Spanish>
                 <Portuguese>O paciente já tem um pirulito de fentanil</Portuguese>
                 <Russian>У пациента уже есть леденец с фентанилом</Russian>
@@ -1619,7 +1631,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FentanylLozenge_Blocked">
                 <English>Patient oral access is blocked by airway adjunct</English>
-                <French>L'accès oral du patient est bloqué par l'adjuvant des voies aériennes.</French>
+                <French>L'accès oral du patient est bloqué par des dispositifs de maintient des voies aériennes.</French>
                 <Spanish>Acceso oral bloqueado por dispositivo de vía aérea</Spanish>
                 <Portuguese>O acesso oral do paciente está bloqueado por um adjuvante de vias aéreas</Portuguese>
                 <Russian>Пероральный доступ перекрыт воздуховодом</Russian>
@@ -1628,7 +1640,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FentanylLozenge_Give_ActionLog">
                 <English>%1 gave Fentanyl Lozenge</English>
-                <French>%1 a donné des pastilles de Fentanyl</French>
+                <French>%1 a donné des pastilles buccales de Fentanyl</French>
                 <Spanish>%1 administró una piruleta de fentanilo</Spanish>
                 <Portuguese>%1 deu pirulito de fentanil</Portuguese>
                 <Russian>%1 выдал леденец с фентанилом</Russian>
@@ -1637,7 +1649,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FentanylLozenge_Give_Complete">
                 <English>Gave Lozenge (OTFC)</English>
-                <French>Donner une pastille (OTFC)</French>
+                <French>A donné une pastille (OTFC)</French>
                 <Spanish>Piruleta de Fentanilo Administrada</Spanish>
                 <Portuguese>Deu pirulito (CFTO)</Portuguese>
                 <Russian>Леденец (ОТЦФ) выдан</Russian>
@@ -1646,7 +1658,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FentanylLozenge_Give_Hint">
                 <English>Fentanyl Lozenge has been placed by %1</English>
-                <French>La pastille de Fentanyl a été placée par %1</French>
+                <French>La pastille buccale de Fentanyl a été placée par %1</French>
                 <Spanish>Piruleta de fentanilo colocada por %1</Spanish>
                 <Portuguese>Pirulito de fentanil foi colocado by %1</Portuguese>
                 <Russian>Леденец с фентанилом установлен пользователем %1</Russian>
@@ -1655,7 +1667,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FentanylLozenge_Lozenge">
                 <English>Lozenge</English>
-                <French>Pastille</French>
+                <French>Pastille buccale</French>
                 <Spanish>Piruleta</Spanish>
                 <Portuguese>Pirulito</Portuguese>
                 <Russian>Леденец</Russian>
@@ -1664,7 +1676,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FentanylLozenge_Remove_Complete">
                 <English>Removed fentanyl lozenge</English>
-                <French>Suppression de la pastille de fentanyl</French>
+                <French>Retrai de la pastille buccale de fentanyl</French>
                 <Spanish>Piruleta de fentanilo retirada</Spanish>
                 <Portuguese>Removeu pirulito de fentanil</Portuguese>
                 <Russian>Леденец с фентанилом изъят</Russian>
@@ -1673,7 +1685,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FentanylLozenge_Remove_Hint">
                 <English>%1 removed lozenge</English>
-                <French>%1 a supprimé la pastille</French>
+                <French>%1 a retiré la pastille buccale</French>
                 <Spanish>%1 retiró la piruleta</Spanish>
                 <Portuguese>%1 removeu</Portuguese>
                 <Russian>%1 удалил леденец</Russian>
@@ -1682,7 +1694,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FentanylLozenge_Remove_HintSelf">
                 <English>Fentanyl lozenge was removed</English>
-                <French>La pastille de Fentanyl a été retirée</French>
+                <French>La pastille buccale de Fentanyl a été retirée</French>
                 <Spanish>La piruleta de fentanilo fue retirada</Spanish>
                 <Portuguese>Pirulito de fentanil foi removido</Portuguese>
                 <Russian>Леденец с фентанилом был удалён</Russian>
@@ -1691,7 +1703,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_FentanylLozenge_Remove_WoreOff_Hint">
                 <English>Fentanyl lozenge wore off and was removed</English>
-                <French>La pastille de Fentanyl s'est estompée et a été éliminée.</French>
+                <French>La pastille buccale de Fentanyl s'est estompée et a été retirée.</French>
                 <Spanish>La piruleta de fentanilo se acabó y fue retirada</Spanish>
                 <Portuguese>Pirulito de fentanil acabou e foi removido</Portuguese>
                 <Russian>Действие леденца закончилось, он был изъят</Russian>
@@ -1700,7 +1712,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_GiveFentanylLozenge">
                 <English>Give Fentanyl Lozenge</English>
-                <French>Donner des pastilles de Fentanyl</French>
+                <French>Donner des pastilles buccales de Fentanyl</French>
                 <Spanish>Dar Piruleta de Fentanilo</Spanish>
                 <Portuguese>Administrar pirulito de fentanil</Portuguese>
                 <Russian>Дать леденец с фентанилом</Russian>
@@ -1709,7 +1721,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_GiveFentanylLozenge_Progress">
                 <English>Giving Fentanyl Lozenge...</English>
-                <French>Donner des pastilles de Fentanyl...</French>
+                <French>Administration de pastille buccale de Fentanyl...</French>
                 <Spanish>Administrando piruleta de fentanilo...</Spanish>
                 <Portuguese>Administrando pirulito de fentanil...</Portuguese>
                 <Russian>Выдача леденца с фентанилом...</Russian>
@@ -1718,7 +1730,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_RemoveFentanylLozenge">
                 <English>Remove Fentanyl Lozenge</English>
-                <French>Supprimer la pastille de Fentanyl</French>
+                <French>Retirer la pastille buccale de Fentanyl</French>
                 <Spanish>Retirar Piruleta de Fentanilo</Spanish>
                 <Portuguese>Remover pirulito de fentanil</Portuguese>
                 <Russian>Забрать леденец с фентанилом</Russian>
@@ -1727,7 +1739,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_RemoveFentanylLozenge_Progress">
                 <English>Removing Fentanyl Lozenge...</English>
-                <French>Suppression de la pastille de Fentanyl...</French>
+                <French>Retrait de la pastille buccale de Fentanyl...</French>
                 <Spanish>Retirando piruleta de fentanilo...</Spanish>
                 <Portuguese>Removendo pirulito de fentanil...</Portuguese>
                 <Russian>Изъятие леденца с фентанилом...</Russian>
@@ -1738,7 +1750,7 @@
         <Container name="// GUI //">
             <Key ID="STR_ACM_Circulation_GUI_BeganTransfusing">
                 <English>%1 began transfusing fluids (%2) into %3</English>
-                <French>%1 a commencé à transfuser des fluides (%2) dans %3</French>
+                <French>%1 a commencé à transfuser (%2) dans %3</French>
                 <Spanish>%1 inició transfusión de (%2) en %3</Spanish>
                 <Polish>%1 rozpoczął transfuzje płynu (%2) do %3</Polish>
                 <Portuguese>%1 começou a transmissção de fluido (%2) em %3</Portuguese>
@@ -1749,7 +1761,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_GUI_CollectingBlood">
                 <English>Collecting Blood [%1x]</English>
-                <French>Collecte de sang [%1x]</French>
+                <French>Prelèvement de sang [%1x]</French>
                 <Spanish>Recolectando sangre [%1x]</Spanish>
                 <Polish>Pobieranie krwi [%1x]</Polish>
                 <Portuguese>Coletando sangue [%1x]</Portuguese>
@@ -1760,7 +1772,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_GUI_MovedTransfusing">
                 <English>%1 moved fluid bag (%2) to %3</English>
-                <French>%1 a déplacé la poche de fluide (%2) vers %3</French>
+                <French>%1 a déplacé la poche de perfusion (%2) vers %3</French>
                 <Spanish>%1 movió la bolsa de fluidos (%2) a %3</Spanish>
                 <Polish>%1 przeniusł torebkę (%2) do %3</Polish>
                 <Portuguese>%1 moveu a bolsa de fluido (%2) para %3</Portuguese>
@@ -1826,7 +1838,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_GUI_TransfusingVolume_FieldBloodTransfusionKit_Short">
                 <English>FBTK</English>
-                <French>FBTK</French>
+                <French>STST</French>
                 <Spanish>KTS</Spanish>
                 <Polish>ZPTK</Polish>
                 <Portuguese>KTSC</Portuguese>
@@ -1837,7 +1849,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_GUI_TransfusingVolume_FreshWholeBlood_Short">
                 <English>FWB</English>
-                <French>ST</French>
+                <French>SF</French>
                 <Spanish>SF</Spanish>
                 <Polish>ŚK</Polish>
                 <Portuguese>Sangue fresco</Portuguese>
@@ -1872,7 +1884,7 @@
         <Container name="// IV/IO Actions //">
             <Key ID="STR_ACM_Circulation_IO_Already">
                 <English>Patient already has IO in the %1</English>
-                <French>Le patient a déjà un IO dans le %1</French>
+                <French>Le patient a déjà une voie IO dans le %1</French>
                 <Spanish>El paciente ya tiene un acceso IO en %1</Spanish>
                 <Polish>IO zostało już podłączone w %1</Polish>
                 <Portuguese>Paciente já tem IO no %1</Portuguese>
@@ -1883,7 +1895,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_IV_Already">
                 <English>Patient already has IV in the %1 (%2)</English>
-                <French>Le patient a déjà une IV dans le %1 (%2)</French>
+                <French>Le patient a déjà une voie IV dans le %1 (%2)</French>
                 <Spanish>El paciente ya tiene un acceso IV en %1 (%2)</Spanish>
                 <Polish>IV zostało już podłączone w %1 (%2)</Polish>
                 <Portuguese>Paciente já tem uma linha IV no %1 (%2)</Portuguese>
@@ -1894,6 +1906,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_IV_Blocked_PressureCuff">
                 <English>IV placement blocked by applied pressure cuff</English>
+                <French>Pose bloquée par le brassage à tension</English>
                 <Spanish>Colocación de vía IV bloqueada por el manguito de presión</Spanish>
                 <Portuguese>Colocação de IV bloqueada pelo esfigmomanômetro</Portuguese>
                 <Russian>IV блокируется установленной манжетой</Russian>
@@ -1902,7 +1915,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_IV_BodyPartTooDamaged">
                 <English>Body part too damaged</English>
-                <French>Trop de blessures sur le corps</French>
+                <French>Trop de blessures sur cette partie du corps</French>
                 <Spanish>Parte del cuerpo demasiado dañada</Spanish>
                 <Polish>Zbyt duże obrażenia na ciele</Polish>
                 <Portuguese>Parte do corpo muito danificada</Portuguese>
@@ -1913,7 +1926,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_IV_FailedToLocateVein">
                 <English>Failed to locate vein</English>
-                <French>N'a pas senti la veine</French>
+                <French>Echec de localisation de la veine</French>
                 <Spanish>No se pudo localizar la vena</Spanish>
                 <Polish>Nie udało się wyczuć żyły</Polish>
                 <Portuguese>Falha em localizar a veia</Portuguese>
@@ -1957,7 +1970,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_InsertIO_EZ">
                 <English>Insert EZ-IO</English>
-                <French>Percer l'accès EZ-IO</French>
+                <French>Inserer une voie EZ-IO</French>
                 <Spanish>Insertar Vía EZ-IO</Spanish>
                 <Polish>Wprowadź EZ-IO</Polish>
                 <Portuguese>Inserir EZ-IO</Portuguese>
@@ -1968,7 +1981,7 @@
             </Key>
             <Key ID="STR_ACM_Circulation_InsertIO_EZ_Progress">
                 <English>Inserting EZ-IO...</English>
-                <French>Percer l'accès EZ-IO...</French>
+                <French>Insertion d'une voie EZ-IO...</French>
                 <Spanish>Insertando vía EZ-IO...</Spanish>
                 <Polish>Wprowadzanie EZ-IO...</Polish>
                 <Portuguese>Inserindo EZ-IO...</Portuguese>
